@@ -1,0 +1,17 @@
+{
+    "name": "jawadahmed91/php-invoice-rounding",
+    "description": "Calculate line-item tax in cents with half-up rounding.",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "scripts": {
+        "test": "@php tests.php",
+        "demo": "@php demo.php"
+    }
+}
